@@ -2,7 +2,7 @@
 
 Fudebo is an iPhone app for learning to write Japanese kana by hand. You see the reading, write the character from memory with your finger, and the app checks your stroke count, stroke order, direction and shape. It is for beginners who want to actually write hiragana (and, with Pro, katakana), one short page a day, with no account and offline use.
 
-[Website](https://sona-orbit.github.io/fudebo/) · [App Store](https://apps.apple.com/app/id6836269334) · [How to use it and FAQ](https://sona-orbit.github.io/fudebo/support/) · [Privacy](https://sona-orbit.github.io/fudebo/privacy/)
+[Website](https://sonaorbit.app/fudebo/) · [App Store](https://apps.apple.com/app/id6836269334) · [How to use it and FAQ](https://sonaorbit.app/fudebo/support/) · [Privacy](https://sonaorbit.app/fudebo/privacy/)
 
 ## Features
 
@@ -17,14 +17,14 @@ Fudebo is an iPhone app for learning to write Japanese kana by hand. You see the
 
 ## Guides
 
-- [How Many Hiragana Are There? 46 Basic Kana and 104 Total](https://sona-orbit.github.io/fudebo/blog/how-many-hiragana/)
-- [Hiragana Stroke Order: All 46 Kana and 12 Tricky Ones](https://sona-orbit.github.io/fudebo/blog/hiragana-stroke-order/)
-- [Can't Memorize Kana? Try Writing Them From Memory](https://sona-orbit.github.io/fudebo/blog/memorize-kana-by-writing-from-memory/)
-- [Hiragana Origins: The Kanji Behind All 46 Characters](https://sona-orbit.github.io/fudebo/blog/hiragana-origins-from-kanji/)
+- [How Many Hiragana Are There? 46 Basic Kana and 104 Total](https://sonaorbit.app/fudebo/blog/how-many-hiragana/)
+- [Hiragana Stroke Order: All 46 Kana and 12 Tricky Ones](https://sonaorbit.app/fudebo/blog/hiragana-stroke-order/)
+- [Can't Memorize Kana? Try Writing Them From Memory](https://sonaorbit.app/fudebo/blog/memorize-kana-by-writing-from-memory/)
+- [Hiragana Origins: The Kanji Behind All 46 Characters](https://sonaorbit.app/fudebo/blog/hiragana-origins-from-kanji/)
 
 ## About this repository
 
-- Source of the Fudebo website, served by GitHub Pages at https://sona-orbit.github.io/fudebo/
+- Source of the Fudebo website, served by GitHub Pages at https://sonaorbit.app/fudebo/
 - Pages in English, 繁體中文, 简体中文, 日本語, 한국어, Español, Deutsch, Français, Português (Brasil) and Tiếng Việt. Static HTML and CSS, no build step on this repository.
 - The writing grid on the home page uses stroke data from [KanjiVG](https://kanjivg.tagaini.net/) by Ulrich Apel, licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 - Published by Sona Orbit. To report a problem, use "Report a problem" in the app's Settings.
