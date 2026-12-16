@@ -211,6 +211,12 @@ h1 .ln { display: block; }
 .stk { flex: none; width: auto; height: 112px; }
 .doc .sec-head h1 { margin: 0; }
 
+/* ---- N5: two real app screens in a simple phone frame ---- */
+.shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: start; }
+.shot { margin: 0; }
+.shot img { display: block; width: 100%; height: auto; border-radius: 34px; border: 8px solid #1C2230; background: #1C2230; box-shadow: var(--shadow); box-sizing: border-box; }
+.shot figcaption { margin-top: 12px; font-size: .9375rem; color: var(--mute); }
+
 /* ---- bands ---- */
 .band { padding: 80px 0; }
 .band-alt { background: var(--band); }
@@ -353,6 +359,8 @@ h3 { font-size: 1.1875rem; font-weight: 800; margin-bottom: 8px; }
   .info div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
 }
 @media (max-width: 440px) {
+  .shots { gap: 14px; }
+  .shot img { border-width: 5px; border-radius: 24px; }
   .stk { height: 72px; }
   .sec-head { gap: 14px; }
   .nav-pv { display: none; }
